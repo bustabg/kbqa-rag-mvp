@@ -60,7 +60,7 @@ ollama pull llama3.1:8b
 
 ### 5) Build the index
 
-Drop PDFs under `data/pdfs/` (or whatever you set in `paths.pdf_dir`), then:
+Drop PDFs under `data/pdfs/` , then:
 
 ```bash
 python -m scripts.build_index
