@@ -1,0 +1,26 @@
+{
+  "paths": {
+    "pdf_dir": "data/pdfs",
+    "index_dir": "index"
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "batch_size": 64
+  },
+  "chunking": {
+    "max_chars": 4000,
+    "overlap_chars": 300,
+    "min_chars": 200
+  },
+  "retrieval": {
+    "top_k": 6
+  },
+  "generation": {
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "model": "llama3.1:8b",
+    "temperature": 0.2,
+    "num_predict": 512,
+    "timeout_sec": 300
+  }
+}
